@@ -1,5 +1,5 @@
 {
-  "version": "20.5.0812.26",
+  "version": "20.5.1212.26",
   "url": "https://raw.githubusercontent.com/Bachphong/Heat/refs/heads/main/BachTinhPhongTool.zip",
-  "changelog": "Phiên bản làm mới toàn diện 100% trong 1 file duy nhất, mở nhanh và mượt hơn. Tích hợp hơn 50 công cụ cứu hộ, cài Win/Office, sửa Máy in LAN, gỡ phần mềm tận gốc vượt Revo, diệt sạch 360/WPS/Opera và nâng cấp hệ thống bảo mật bản quyền mới."
+  "changelog": "Phiên bản v20.5.1212.26: Nâng cấp máy chủ bản quyền thế hệ mới tốc độ cao & ổn định vượt trội, tối ưu nhận diện chuẩn PCIe GPU Laptop, nâng cấp bộ Dọn Ổ C An Toàn 24 hạng mục, Dọn Tàn Dư Phần Mềm, Gỡ Phần Mềm Tận Gốc & Cứu Hộ Ổ WinPE trong 1 file duy nhất."
 }

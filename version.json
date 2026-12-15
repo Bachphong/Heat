@@ -1,5 +1,5 @@
 {
-  "version": "20.5.1212.26",
+  "version": "20.5.1512.26",
   "url": "https://raw.githubusercontent.com/Bachphong/Heat/refs/heads/main/BachTinhPhongTool.zip",
-  "changelog": "Phiên bản v20.5.1212.26: Nâng cấp máy chủ bản quyền thế hệ mới tốc độ cao & ổn định vượt trội, tối ưu nhận diện chuẩn PCIe GPU Laptop, nâng cấp bộ Dọn Ổ C An Toàn 24 hạng mục, Dọn Tàn Dư Phần Mềm, Gỡ Phần Mềm Tận Gốc & Cứu Hộ Ổ WinPE trong 1 file duy nhất."
+  "changelog": "Phiên bản v20.5.1512.26: Chuẩn hóa kiểm định bản quyền Windows & Office (tách rõ Retail/Digital, MAK, GVLK và C2R-R2V), nâng cấp dọn sạch Crack tận gốc (KMS38 ACL, ClipSVC, OSPP/All-User, QuickRepair Office C2R, Prefetch/Recent/BAM) kèm tùy chọn phạm vi Windows/Office, nâng cấp Sửa & Cài Ép Canon 2900/3300/6030 USB trên Win 11 (tự gỡ Device Manager, IppUsb & cài ép .INF); bổ sung lọc & kiểm tra chữ ký .cat Driver Offline, nâng cấp sửa Spooler đủ 4 file chuẩn Microsoft & gỡ triệt để bộ cài máy in, vá NetworkProvider/chia sẻ LAN, đo tốc độ DNS qua UDP 53 và Quét LAN NetBIOS/SMB/WOL."
 }

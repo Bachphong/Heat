@@ -1,5 +1,5 @@
 {
-  "version": "20.5.1512.26",
+  "version": "20.5.1812.26",
   "url": "https://raw.githubusercontent.com/Bachphong/Heat/refs/heads/main/BachTinhPhongTool.zip",
-  "changelog": "Phiên bản v20.5.1512.26: Chuẩn hóa kiểm định bản quyền Windows & Office (tách rõ Retail/Digital, MAK, GVLK và C2R-R2V), nâng cấp dọn sạch Crack tận gốc (KMS38 ACL, ClipSVC, OSPP/All-User, QuickRepair Office C2R, Prefetch/Recent/BAM) kèm tùy chọn phạm vi Windows/Office, nâng cấp Sửa & Cài Ép Canon 2900/3300/6030 USB trên Win 11 (tự gỡ Device Manager, IppUsb & cài ép .INF); bổ sung lọc & kiểm tra chữ ký .cat Driver Offline, nâng cấp sửa Spooler đủ 4 file chuẩn Microsoft & gỡ triệt để bộ cài máy in, vá NetworkProvider/chia sẻ LAN, đo tốc độ DNS qua UDP 53 và Quét LAN NetBIOS/SMB/WOL."
+  "changelog": "Phiên bản v20.5.1812.26: Nâng cấp Trạm Phát IP USB-to-IP ưu tiên Hostname (.local/mDNS) + tự nhận khổ giấy A3/A4/A5/Letter (hỗ trợ mượt Canon 3500/6030/2900); bổ sung kho tải driver chính hãng Canon LBP 3500 (A3/A4 x64/x86) & nhóm UFR II / imageRUNNER; nâng cấp sửa lỗi 0x00000709 toàn diện phía Máy trạm (RPC Named Pipe, Local GPO Registry.pol bền vững, Smart Credential đa dạng thức, Local Port tự khớp driver & nút sang Trạm Phát IP); thêm sửa lỗi 0x000006A6 (RPC_S_INVALID_BINDING) & nâng cấp 0x00000057 sửa 4 tầng đích danh từng máy in (không xóa máy in khác, tự sao lưu & hoàn tác .reg); nâng cấp Reset Start & Search / Fix Windows Search trị triệt để lỗi khung tìm kiếm trắng/mờ xám Win 10/11."
 }
